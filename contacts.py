@@ -14,11 +14,13 @@ def view_contacts(data):
 
 def search_contacts(data, search_key):
     for i in range(0, len(data)):
-        if search_key in data[i]["name"] :
+        if search_key in data[i]["name"]:
             print(f'{data[i]["name"]},{data[i]["number"]}')
             return i
-
+        else: return "Contact not found"
+        
 def delete_contact(data,contact):
     data.pop(contact)
     save_contacts(data)
-    
+
+
